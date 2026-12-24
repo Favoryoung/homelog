@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="puttyTitle puttyDesc">
+  <title id="puttyTitle">普通腻子与耐水腻子对比简笔画</title>
+  <desc id="puttyDesc">普通腻子遇到潮气会起皮、掉粉、开裂；耐水腻子更防潮、更坚固。</desc>
+  <defs>
+    <pattern id="puttyHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.4" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <path d="M400 40 L400 420" stroke="#22344a" stroke-width="2" stroke-dasharray="7 9" opacity=".35"/>
+
+  <!-- 左：普通腻子 -->
+  <rect x="66" y="130" width="274" height="220" fill="#fbf7ec" stroke="#22344a" stroke-width="3.4"/>
+  <rect x="66" y="130" width="274" height="220" fill="url(#puttyHatch)"/>
+  <!-- 水汽 -->
+  <g fill="#2e6c93" stroke="none">
+    <path d="M126 64 C131 74 136 79 136 85 C136 92 131 97 126 97 C121 97 116 92 116 85 C116 79 121 74 126 64 Z"/>
+    <path d="M186 44 C191 54 196 59 196 65 C196 72 191 77 186 77 C181 77 176 72 176 65 C176 59 181 54 186 44 Z"/>
+    <path d="M250 66 C255 76 260 81 260 87 C260 94 255 99 250 99 C245 99 240 94 240 87 C240 81 245 76 250 66 Z"/>
+  </g>
+  <!-- 起皮、掉粉、裂纹 -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 168 C116 182 142 182 156 166 C170 184 194 184 208 168"/>
+    <path d="M228 174 C242 190 268 190 282 172 C298 188 316 184 326 170"/>
+    <path d="M110 222 C136 232 164 220 190 230 C214 238 240 226 264 234"/>
+    <path d="M188 182 L180 240 L204 286 L194 332"/>
+    <path d="M250 206 L264 254 L254 310"/>
+  </g>
+  <g stroke="#3e7457" stroke-width="0" fill="#9c8a70">
+    <circle cx="128" cy="280" r="4" opacity=".5"/>
+    <circle cx="236" cy="300" r="3.5" opacity=".5"/>
+    <circle cx="300" cy="322" r="4" opacity=".5"/>
+  </g>
+  <g stroke="#cf462d" stroke-width="4.4" stroke-linecap="round">
+    <path d="M302 62 L334 96 M334 62 L302 96"/>
+  </g>
+  <text x="204" y="392" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#59677a">普通腻子</text>
+  <text x="204" y="424" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">遇潮起皮 · 掉粉 · 开裂</text>
+
+  <!-- 右：耐水腻子 -->
+  <rect x="458" y="130" width="274" height="220" fill="#eef4f6" stroke="#22344a" stroke-width="3.4"/>
+  <rect x="458" y="130" width="274" height="220" fill="url(#puttyHatch)"/>
+  <!-- 水珠被挡在外面 -->
+  <g fill="#2e6c93" stroke="none">
+    <path d="M520 64 C525 74 530 79 530 85 C530 92 525 97 520 97 C515 97 510 92 510 85 C510 79 515 74 520 64 Z"/>
+    <path d="M600 46 C605 56 610 61 610 67 C610 74 605 79 600 79 C595 79 590 74 590 67 C590 61 595 56 600 46 Z"/>
+    <path d="M680 66 C685 76 690 81 690 87 C690 94 685 99 680 99 C675 99 670 94 670 87 C670 81 675 76 680 66 Z"/>
+  </g>
+  <g stroke="#2e6c93" stroke-width="2.6" stroke-linecap="round">
+    <path d="M504 112 C486 126 474 136 464 148"/>
+    <path d="M588 96 C574 108 562 116 552 126"/>
+    <path d="M694 112 C712 126 726 136 738 146"/>
+  </g>
+  <!-- 平整表面 + 对勾 -->
+  <g stroke="#3e7457" stroke-width="2.8" stroke-linecap="round">
+    <path d="M486 220 C560 214 634 226 706 218"/>
+    <path d="M486 268 C560 262 634 274 706 266"/>
+  </g>
+  <g stroke="#3e7457" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M526 182 L542 198 L572 162"/>
+  </g>
+  <text x="594" y="392" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">耐水腻子</text>
+  <text x="594" y="424" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#3e7457">防潮 · 坚固 · 不掉粉</text>
+</svg>

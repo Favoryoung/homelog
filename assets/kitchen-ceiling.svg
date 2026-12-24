@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="ceilTitle ceilDesc">
+  <title id="ceilTitle">厨房吊顶标高低于窗顶的简笔画</title>
+  <desc id="ceilDesc">厨房贴砖到窗边才发现，原计划的吊顶高度比窗户上边还要低。</desc>
+  <defs>
+    <marker id="ceilArrowRed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <pattern id="ceilTile" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" stroke="#2e6c93" stroke-width="1.2" opacity=".26"/>
+    </pattern>
+  </defs>
+
+  <!-- 墙面 -->
+  <rect x="46" y="40" width="708" height="330" fill="#fbf7ec" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- 地面 -->
+  <path d="M46 370 C230 374 560 366 754 370" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 已贴瓷砖区域 -->
+  <rect x="64" y="228" width="670" height="140" fill="#eef4f6" stroke="#22344a" stroke-width="2.8"/>
+  <rect x="64" y="228" width="670" height="140" fill="url(#ceilTile)"/>
+  <text x="110" y="356" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">瓷砖已贴到窗边</text>
+
+  <!-- 窗户 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="514" y="128" width="186" height="218" fill="#d6e4ec"/>
+    <path d="M607 128 L607 346 M514 232 L700 232"/>
+    <path d="M514 346 L700 346" stroke-width="4"/>
+  </g>
+  <text x="606" y="162" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">窗顶</text>
+
+  <!-- 吊顶标高线（比窗顶低） -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round">
+    <path d="M72 196 L738 196" stroke-dasharray="11 8"/>
+    <!-- 激光水平仪 -->
+    <rect x="86" y="204" width="44" height="26" rx="5" fill="#d6e4ec" stroke="#cf462d" stroke-width="2.4"/>
+    <path d="M100 204 L100 196 M116 204 L116 196" stroke-width="2.2"/>
+    <path d="M130 196 L738 196" stroke-dasharray="4 6" opacity=".5"/>
+  </g>
+  <text x="108" y="252" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#cf462d">激光放线</text>
+
+  <!-- 箭头说明 -->
+  <text x="330" y="150" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="24" fill="#cf462d">吊顶比窗顶还低！</text>
+  <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M330 164 L330 188" marker-end="url(#ceilArrowRed)"/>
+    <path d="M300 218 C340 226 386 218 430 224" />
+  </g>
+  <text x="398" y="252" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">窗框会被吊顶压住，瓷砖收口也尴尬</text>
+
+  <!-- 左侧窗顶虚线对比 -->
+  <path d="M504 128 L480 128" stroke="#2e6c93" stroke-width="2.4" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+  <!-- 底部批注 -->
+  <text x="64" y="428" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">厨房吊顶设计时一起激光放线：先定吊顶标高，再定瓷砖贴到哪</text>
+</svg>

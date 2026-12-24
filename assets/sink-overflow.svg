@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="sinkTitle sinkDesc">
+  <title id="sinkTitle">水槽溢水口抵住橱柜壁的简笔画</title>
+  <desc id="sinkDesc">水槽溢水口在右侧，正好顶到下方橱柜壁，没有安装空间，只能给橱柜壁开个孔才装上。</desc>
+  <defs>
+    <pattern id="sinkCab" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="13" stroke="#22344a" stroke-width="1.4" opacity=".2"/>
+    </pattern>
+  </defs>
+
+  <!-- 橱柜台面 / 柜体 -->
+  <rect x="70" y="82" width="660" height="296" rx="4" fill="#fbf7ec" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="70" y="82" width="660" height="296" rx="4" fill="url(#sinkCab)"/>
+
+  <!-- 水槽（俯视） -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="174" y="150" width="356" height="190" rx="18" fill="#d6e4ec"/>
+    <rect x="194" y="170" width="316" height="150" rx="12" fill="#eef4f6" stroke-width="2.2"/>
+    <!-- 下水口 -->
+    <circle cx="352" cy="262" r="17" fill="#fbf7ec"/>
+    <path d="M344 256 L344 268 M352 252 L352 272 M360 256 L360 268" stroke-width="2.2"/>
+  </g>
+  <!-- 龙头孔 -->
+  <circle cx="352" cy="122" r="14" fill="#fbf7ec" stroke="#22344a" stroke-width="2.8"/>
+  <text x="352" y="118" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">龙头位</text>
+
+  <!-- 溢水口在右侧，抵到橱柜壁 -->
+  <g stroke="#cf462d" stroke-width="3.2" stroke-linecap="round">
+    <circle cx="532" cy="230" r="12" fill="#fbf7ec"/>
+    <circle cx="532" cy="230" r="38" stroke-dasharray="8 7"/>
+  </g>
+  <text x="566" y="186" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d">溢水口在右边</text>
+
+  <!-- 橱柜内壁 -->
+  <path d="M540 100 L540 360" stroke="#22344a" stroke-width="3.4"/>
+  <path d="M540 360 L730 360" stroke="#22344a" stroke-width="3.4"/>
+  <!-- 抵住的地方画红 X -->
+  <g stroke="#cf462d" stroke-width="5" stroke-linecap="round">
+    <path d="M512 252 L558 288 M558 252 L512 288"/>
+  </g>
+  <text x="628" y="274" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">正好抵住柜壁</text>
+  <text x="628" y="304" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">没有安装空间</text>
+
+  <!-- 角磨机开孔示意 -->
+  <g transform="translate(628 344)">
+    <circle cx="-46" cy="0" r="9" fill="#fbf7ec" stroke="#22344a" stroke-width="2.6"/>
+    <path d="M-46 0 L-76 -22 M-76 -22 L-94 -12" stroke="#22344a" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M-38 0 L42 0" stroke="#cf462d" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="38" y="36" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">后来用角磨机开孔才装上</text>
+  </g>
+
+  <!-- 顶部 / 底部文字 -->
+  <text x="94" y="66" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">水槽买回来才发现：溢水口方向没和橱柜对一遍</text>
+  <text x="70" y="424" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">下单前确认溢水口 / 下水口方向，给橱柜预留至少 5cm 安装空间</text>
+</svg>

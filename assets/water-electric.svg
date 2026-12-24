@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="waterTitle waterDesc">
+  <title id="waterTitle">关水关电提示牌与角阀漏水的简笔画</title>
+  <desc id="waterDesc">工人没关总水，角阀又没拧紧，水漫了半个客厅，墙上贴着人走关水关电的提示牌。</desc>
+  <defs>
+    <pattern id="waterHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.4" opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <!-- 墙面 -->
+  <rect x="40" y="40" width="720" height="292" fill="url(#waterHatch)" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- 地面 -->
+  <path d="M40 332 L760 332" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 水管与角阀 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="86" y="128" width="140" height="26" rx="4" fill="#e3b675"/>
+    <rect x="200" y="120" width="46" height="42" rx="5" fill="#d6e4ec"/>
+    <path d="M220 120 L220 100 L246 100 L246 112" stroke-width="3"/>
+    <circle cx="236" cy="140" r="5" fill="#cf462d" stroke="none"/>
+    <path d="M168 154 L168 200" stroke-width="3"/>
+    <path d="M156 200 L180 200" stroke-width="4"/>
+  </g>
+  <!-- 漏水的水滴 -->
+  <g fill="#2e6c93" stroke="none">
+    <path d="M168 216 C172 224 176 228 176 233 C176 239 172 244 168 244 C164 244 160 239 160 233 C160 228 164 224 168 216 Z"/>
+    <path d="M176 262 C179 268 182 272 182 276 C182 281 179 285 176 285 C173 285 170 281 170 276 C170 272 173 268 176 262 Z"/>
+  </g>
+
+  <!-- 地面水波 -->
+  <g stroke="#2e6c93" stroke-width="3" stroke-linecap="round">
+    <path d="M56 360 C110 348 156 366 210 354 C264 344 316 364 370 354 C424 344 478 364 532 354 C586 344 646 362 700 352 C722 348 738 352 752 350"/>
+    <path d="M86 380 C130 370 168 384 212 374 C256 366 296 382 340 374"/>
+    <path d="M470 388 C520 378 574 392 626 382 C656 378 686 384 716 382"/>
+    <path d="M108 406 C160 396 214 412 268 402"/>
+  </g>
+  <text x="614" y="430" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#cf462d">半个客厅被泡了</text>
+  <text x="70" y="430" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">角阀没拧紧 + 总水没关</text>
+
+  <!-- 提示牌 -->
+  <g transform="rotate(1.5 580 140)">
+    <rect x="468" y="84" width="236" height="118" rx="10" fill="#fbf7ec" stroke="#cf462d" stroke-width="3.4"/>
+    <rect x="480" y="96" width="212" height="94" rx="6" stroke="#cf462d" stroke-width="1.6" stroke-dasharray="6 6"/>
+    <text x="586" y="136" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="25" fill="#cf462d">人走关水关电</text>
+    <text x="586" y="171" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">每日收工 · 逐项确认</text>
+    <!-- 小水滴 + 插头图标 -->
+    <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+      <path d="M444 118 C448 126 452 130 452 135 C452 141 448 146 444 146 C440 146 436 141 436 135 C436 130 440 126 444 118 Z" fill="#2e6c93" stroke="#2e6c93"/>
+    </g>
+    <!-- 挂牌挂绳 -->
+    <path d="M520 84 L504 64 M684 84 L696 66" stroke="#22344a" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="504" cy="62" r="4" fill="#22344a"/>
+    <circle cx="697" cy="64" r="4" fill="#22344a"/>
+  </g>
+
+  <!-- 左上角小注 -->
+  <text x="80" y="88" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">下班没人检查总阀</text>
+  <path d="M130 98 C140 106 150 112 160 114" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

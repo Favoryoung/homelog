@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="sillTitle sillDesc">
+  <title id="sillTitle">窗台材料对比简笔画</title>
+  <desc id="sillDesc">左边窗台直接刷乳胶漆，起皮留污渍还容易磕坏；右边用窗台石或瓷砖，防水好擦。</desc>
+  <defs>
+    <pattern id="sillHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.4" opacity=".2"/>
+    </pattern>
+  </defs>
+
+  <!-- 中间分隔 -->
+  <path d="M400 40 L400 430" stroke="#22344a" stroke-width="2" stroke-dasharray="7 9" opacity=".35"/>
+
+  <!-- 左：直接刷乳胶漆 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 窗框 -->
+    <path d="M120 70 L120 246 M304 70 L304 246 M108 246 L316 246"/>
+    <!-- 窗下墙体 -->
+    <rect x="72" y="246" width="268" height="148" fill="url(#sillHatch)"/>
+    <!-- 水面污渍 -->
+    <path d="M132 300 C160 288 190 306 218 294 C246 284 272 304 300 294" stroke="#2e6c93" stroke-width="2.4" opacity=".7"/>
+    <path d="M170 322 C196 314 220 326 244 318" stroke="#cf462d" stroke-width="2.4" opacity=".8"/>
+  </g>
+  <!-- 起皮 -->
+  <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 262 C128 274 150 276 162 264 C172 280 194 282 204 266"/>
+    <path d="M228 258 C238 272 260 272 272 260"/>
+    <!-- 磕坏的小角 -->
+    <path d="M84 270 L96 286 L112 278"/>
+  </g>
+  <g stroke="#cf462d" stroke-width="4.4" stroke-linecap="round">
+    <path d="M150 34 L184 68 M184 34 L150 68"/>
+  </g>
+  <text x="168" y="112" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#59677a">直接刷乳胶漆</text>
+  <text x="206" y="430" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">起皮 · 留污渍 · 一磕就坏</text>
+
+  <!-- 右：窗台石 / 瓷砖 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 70 L480 234 M664 70 L664 234 M468 234 L676 234"/>
+    <!-- 窗下墙体 -->
+    <rect x="432" y="246" width="268" height="148" fill="url(#sillHatch)"/>
+    <!-- 窗台石 / 瓷砖台面 -->
+    <rect x="420" y="230" width="296" height="20" rx="3" fill="#d8cdb8"/>
+    <path d="M420 236 L408 242 M712 236 L724 242" stroke-width="2.4"/>
+  </g>
+  <!-- 水珠滑落 -->
+  <g fill="#2e6c93" stroke="none">
+    <path d="M548 164 C552 172 556 176 556 181 C556 187 552 192 548 192 C544 192 540 187 540 181 C540 176 544 172 548 164 Z"/>
+    <path d="M620 184 C624 192 628 196 628 201 C628 207 624 212 620 212 C616 212 612 207 612 201 C612 196 616 192 620 184 Z"/>
+    <circle cx="470" cy="252" r="5"/>
+    <circle cx="694" cy="252" r="5"/>
+  </g>
+  <g stroke="#3e7457" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M654 54 L666 68 L690 38"/>
+  </g>
+  <g stroke="#2e6c93" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 6">
+    <path d="M548 196 C540 212 520 224 470 228"/>
+    <path d="M620 216 C636 222 670 228 694 230"/>
+  </g>
+  <text x="566" y="112" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#3e7457">窗台石 / 瓷砖</text>
+  <text x="566" y="430" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#3e7457">防水 · 好擦 · 不怕磕</text>
+
+  <!-- 底部说明 -->
+</svg>

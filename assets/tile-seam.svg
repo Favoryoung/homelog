@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="seamTitle seamDesc">
+  <title id="seamTitle">厕所门下方瓷砖接缝示意简笔画</title>
+  <desc id="seamDesc">干区浅色瓷砖和厕所深色瓷砖的接缝留在厕所门正下方，关门后看不见接缝。</desc>
+  <defs>
+    <pattern id="seamTileA" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 L0 0 0 26" stroke="#2e6c93" stroke-width="1.2" opacity=".3"/>
+    </pattern>
+    <pattern id="seamTileB" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 L0 0 0 26" stroke="#3e7457" stroke-width="1.2" opacity=".35"/>
+    </pattern>
+  </defs>
+
+  <!-- 墙体 -->
+  <rect x="48" y="52" width="704" height="304" fill="#fbf7ec" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- 门洞 -->
+  <path d="M276 356 L276 96 L524 96 L524 356" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round" fill="#eef4f6"/>
+  <!-- 关闭的门扇 -->
+  <rect x="286" y="110" width="228" height="238" rx="2" fill="#e3b675" stroke="#22344a" stroke-width="3"/>
+  <rect x="302" y="126" width="196" height="206" rx="2" stroke="#22344a" stroke-width="1.8" opacity=".55"/>
+  <circle cx="490" cy="242" r="6" fill="#22344a" stroke="none"/>
+
+  <!-- 地面瓷砖：干区 / 湿区 -->
+  <g stroke="#22344a" stroke-width="3.2">
+    <rect x="48" y="356" width="356" height="58" fill="#d6e4ec"/>
+    <rect x="48" y="356" width="356" height="58" fill="url(#seamTileA)"/>
+    <rect x="400" y="356" width="352" height="58" fill="#bfd8c7"/>
+    <rect x="400" y="356" width="352" height="58" fill="url(#seamTileB)"/>
+  </g>
+  <!-- 接缝（门正下方） -->
+  <path d="M400 356 L400 420" stroke="#cf462d" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 5"/>
+  <!-- 红色圆圈强调 -->
+  <ellipse cx="400" cy="378" rx="30" ry="22" stroke="#cf462d" stroke-width="2.6" stroke-dasharray="7 6" fill="none"/>
+  <!-- 箭头批注 -->
+  <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M566 330 C520 336 470 346 432 360"/>
+    <path d="M448 352 L430 362 L452 372"/>
+  </g>
+  <text x="636" y="312" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d">接缝放在门正下方</text>
+  <text x="636" y="338" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="14" fill="#59677a">关门后看不见两种砖</text>
+
+  <!-- 左右说明 -->
+  <text x="78" y="390" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">干区</text>
+  <text x="708" y="390" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">湿区</text>
+
+  <!-- 关门虚线示意 -->
+  <g stroke="#2e6c93" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="7 7">
+    <path d="M286 356 L514 356"/>
+  </g>
+  <text x="490" y="132" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">关门后</text>
+
+  <!-- 底部小注 -->
+  <text x="68" y="444" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">干湿区两种砖的接缝，提前和瓦工排砖对齐门扇位置</text>
+</svg>

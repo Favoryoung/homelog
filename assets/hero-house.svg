@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" fill="none" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">手绘装修中的小房子与卷尺</title>
+  <g stroke="#22344a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 地面 -->
+    <path d="M26 374 C150 366 360 378 494 370" stroke-width="3.8"/>
+    <!-- 房体 -->
+    <path d="M128 190 L392 187 L390 370 L130 372 Z" fill="#fbf7ec"/>
+    <!-- 屋顶 -->
+    <path d="M80 196 L262 60 L448 192"/>
+    <path d="M100 190 C184 130 330 72 422 184" opacity=".22" stroke-width="2.4"/>
+    <!-- 烟囱 -->
+    <path d="M354 120 L354 84 L384 84 L384 142"/>
+    <path d="M446 96 C470 86 478 66 474 48 M470 112 C492 106 504 90 504 70" opacity=".55" stroke-width="2.4"/>
+    <!-- 门 -->
+    <path d="M236 371 L236 284 C236 270 306 266 308 286 L308 370" fill="#e3b675"/>
+    <circle cx="290" cy="328" r="4.5" fill="#22344a" stroke="none"/>
+    <!-- 左窗 -->
+    <rect x="152" y="226" width="48" height="54" rx="3" fill="#d6e4ec"/>
+    <path d="M176 226 L176 280 M152 253 L200 253" stroke-width="2.4"/>
+    <!-- 右窗 -->
+    <rect x="332" y="230" width="46" height="48" rx="3" fill="#d6e4ec"/>
+    <path d="M355 230 L355 278 M332 254 L378 254" stroke-width="2.4"/>
+    <!-- 卷尺 -->
+    <path d="M46 332 C88 318 110 340 150 328 C172 322 184 330 198 326" stroke="#cf462d" stroke-width="5"/>
+    <path d="M58 330 L58 344 M76 324 L76 338 M94 322 L94 336 M112 326 L112 340 M130 330 L130 344 M148 329 L149 343 M170 324 L170 338" stroke="#cf462d" stroke-width="2.4"/>
+    <!-- 警告牌 -->
+    <circle cx="438" cy="292" r="36" fill="#cf462d" stroke="#cf462d" stroke-width="3"/>
+    <path d="M438 272 L438 300" stroke="#fbf7ec" stroke-width="6"/>
+    <circle cx="438" cy="314" r="3.6" fill="#fbf7ec" stroke="none"/>
+    <!-- 辅助虚线箭头 -->
+    <path d="M398 122 C420 106 448 108 468 126" stroke="#2e6c93" stroke-width="2.6" stroke-dasharray="7 8"/>
+    <path d="M460 112 L470 127 L452 136" stroke="#2e6c93" stroke-width="2.6"/>
+    <!-- 地上的小草 -->
+    <path d="M420 372 C424 358 420 352 418 348 M426 372 C430 360 438 356 440 350 M446 372 C448 360 454 356 454 350" stroke="#3e7457" stroke-width="2.6"/>
+    <circle cx="470" cy="336" r="3" fill="#3e7457" stroke="none"/>
+  </g>
+  <!-- 印章 -->
+  <g transform="translate(134 300) rotate(-5)">
+    <rect x="0" y="0" width="76" height="36" rx="4" stroke="#cf462d" stroke-width="2.6" fill="none"/>
+    <text x="38" y="25" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d" letter-spacing="2">装修中</text>
+  </g>
+</svg>

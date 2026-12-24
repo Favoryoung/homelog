@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="doorTitle doorDesc">
+  <title id="doorTitle">门洞被瓷砖和门框吃掉 13 厘米的简笔画</title>
+  <desc id="doorDesc">图纸门洞 70 厘米，贴上瓷砖并装上木门门框后，完成面净宽只剩 57 厘米。</desc>
+  <defs>
+    <marker id="doorArrowInk" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#22344a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="doorArrowRed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="doorArrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="#2e6c93"/>
+    </marker>
+    <pattern id="doorHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.5" opacity=".22"/>
+    </pattern>
+    <pattern id="doorHatchBlue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2e6c93" stroke-width="1.5" opacity=".45"/>
+    </pattern>
+  </defs>
+
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 两侧墙体 -->
+    <rect x="70" y="96" width="230" height="294" fill="url(#doorHatch)"/>
+    <rect x="500" y="96" width="230" height="294" fill="url(#doorHatch)"/>
+    <!-- 门洞上方过梁 -->
+    <path d="M52 96 C240 90 560 100 748 94 L748 58 C560 54 240 60 52 58 Z" fill="#fbf7ec"/>
+    <!-- 地面 -->
+    <path d="M36 390 C220 394 590 386 764 390"/>
+
+    <!-- 贴砖：两侧各 2cm -->
+    <rect x="300" y="96" width="10" height="294" fill="url(#doorHatchBlue)" stroke="#2e6c93" stroke-width="2.4"/>
+    <rect x="490" y="96" width="10" height="294" fill="url(#doorHatchBlue)" stroke="#2e6c93" stroke-width="2.4"/>
+    <!-- 门框：两侧各 4.5cm -->
+    <rect x="310" y="96" width="9" height="294" fill="#e3b675" stroke-width="2.6"/>
+    <rect x="481" y="96" width="9" height="294" fill="#e3b675" stroke-width="2.6"/>
+  </g>
+
+  <!-- 图纸 70cm 标注 -->
+  <g stroke="#22344a" stroke-width="2.4" stroke-linecap="round">
+    <path d="M300 36 L500 36" marker-start="url(#doorArrowInk)" marker-end="url(#doorArrowInk)"/>
+    <path d="M300 25 L300 52 M500 25 L500 52"/>
+  </g>
+  <text x="400" y="18" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="25" fill="#22344a">图纸门洞 70cm</text>
+
+  <!-- 完成面 57cm 标注 -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round">
+    <path d="M319 420 L481 420" marker-start="url(#doorArrowRed)" marker-end="url(#doorArrowRed)"/>
+    <path d="M319 408 L319 432 M481 408 L481 432"/>
+  </g>
+  <text x="400" y="448" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="27" fill="#cf462d">完成面只剩 57cm</text>
+
+  <!-- 左侧蓝色虚线，对比 70 与 57 -->
+  <g stroke="#2e6c93" stroke-width="2" stroke-dasharray="6 7" opacity=".85">
+    <path d="M300 398 L300 108"/>
+    <path d="M500 398 L500 108"/>
+  </g>
+
+  <!-- 右侧材料标注 -->
+  <g stroke="#2e6c93" stroke-width="2.2" stroke-linecap="round">
+    <path d="M556 152 C534 152 528 152 510 154 L496 164" marker-end="url(#doorArrowBlue)"/>
+    <path d="M556 206 C534 206 528 206 512 204 L486 200" marker-end="url(#doorArrowBlue)"/>
+  </g>
+  <text x="566" y="160" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#2e6c93">瓷砖 +2cm / 侧</text>
+  <text x="566" y="214" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">门框 +4.5cm / 侧</text>
+
+  <!-- 中间红色批注 -->
+  <g transform="rotate(-3 400 248)">
+    <text x="400" y="244" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="32" fill="#cf462d">少了 13cm</text>
+    <path d="M342 258 C378 268 424 250 458 260" stroke="#cf462d" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 左下角小算式 -->
+  <text x="124" y="430" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">70 − 4 − 9 = 57</text>
+</svg>

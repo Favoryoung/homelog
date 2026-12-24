@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="bpTitle bpDesc">
+  <title id="bpTitle">审核施工设计图简笔画</title>
+  <desc id="bpDesc">施工图上漏标了一面没建的墙和一面没拆的墙，土建后期补做还要加价。</desc>
+  <defs>
+    <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 L0 0 0 20" stroke="#2e6c93" stroke-width="0.8" opacity=".22"/>
+    </pattern>
+    <marker id="bpArrowRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#cf462d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 图纸 -->
+  <g transform="rotate(-1.5 400 240)">
+    <rect x="96" y="46" width="608" height="356" rx="4" fill="#eef4f6" stroke="#22344a" stroke-width="3.4"/>
+    <rect x="96" y="46" width="608" height="356" rx="4" fill="url(#bpGrid)"/>
+    <!-- 户型外墙 -->
+    <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="150" y="140" width="500" height="214"/>
+      <!-- 内部隔墙 -->
+      <path d="M318 140 L318 254 L410 254"/>
+      <path d="M470 226 L470 354"/>
+      <path d="M648 140 L648 246 L470 246"/>
+    </g>
+
+    <!-- 没建的墙：红色虚线 + 叉 -->
+    <g stroke="#cf462d" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7">
+      <path d="M232 140 L232 270"/>
+    </g>
+    <g stroke="#cf462d" stroke-width="4.6" stroke-linecap="round">
+      <path d="M216 196 L248 228 M248 196 L216 228"/>
+    </g>
+    <text x="232" y="122" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">这面墙没建</text>
+    <path d="M232 130 L232 148" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- 没拆的墙：红色实线涂抹 + 叉 -->
+    <g stroke="#cf462d" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7">
+      <path d="M520 246 L520 354"/>
+    </g>
+    <g stroke="#cf462d" stroke-width="4.6" stroke-linecap="round">
+      <path d="M506 276 L534 304 M534 276 L506 304"/>
+    </g>
+    <text x="520" y="122" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">这面墙没拆</text>
+    <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+      <path d="M652 132 C620 138 574 148 540 232" marker-end="url(#bpArrowRed)"/>
+    </g>
+
+    <!-- 红笔圈注 -->
+    <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round">
+      <path d="M188 176 C170 250 250 320 380 316" stroke-dasharray="9 7"/>
+    </g>
+
+    <!-- 红色印章 -->
+    <g transform="translate(566 330) rotate(-8)">
+      <rect x="0" y="0" width="106" height="40" rx="5" stroke="#cf462d" stroke-width="2.6"/>
+      <text x="53" y="28" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">待审核</text>
+    </g>
+  </g>
+
+  <!-- 左上批注 -->
+  <text x="56" y="32" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#59677a">施工前逐面墙核对图纸</text>
+  <!-- 右上加价提醒 -->
+  <g transform="rotate(3 650 32)">
+    <text x="646" y="34" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">后期补做 → 加价！</text>
+  </g>
+  <text x="400" y="440" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">哪面拆、哪面建、门窗洞尺寸，逐个打勾确认</text>
+</svg>

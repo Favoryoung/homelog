@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="sockTitle sockDesc">
+  <title id="sockTitle">插座被沙发挡住的简笔画</title>
+  <desc id="sockDesc">墙面上沙发位置没有提前放线，沙发靠墙后把正后方的插座全部挡住，旁边书桌的插座则按家具高度定位。</desc>
+  <defs>
+    <marker id="sockArrowInk" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#22344a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="sockArrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#2e6c93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <pattern id="sockHatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#22344a" stroke-width="1.4" opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <!-- 墙面 -->
+  <rect x="48" y="44" width="704" height="344" fill="url(#sockHatch)" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M36 388 C240 394 560 384 764 388" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 家具放线（虚线） -->
+  <g stroke="#2e6c93" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 8" opacity=".85">
+    <path d="M188 120 L188 386"/>
+    <path d="M474 120 L474 386"/>
+  </g>
+  <text x="331" y="92" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#2e6c93">先放线：把家具投影画到墙上</text>
+  <g stroke="#2e6c93" stroke-width="2.2" stroke-linecap="round">
+    <path d="M176 102 C176 92 184 86 196 84" marker-end="url(#sockArrowBlue)"/>
+    <path d="M486 102 C486 92 478 86 466 84" marker-end="url(#sockArrowBlue)"/>
+  </g>
+
+  <!-- 沙发 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 靠背 -->
+    <rect x="208" y="218" width="246" height="66" rx="16" fill="#eef4f5"/>
+    <!-- 坐垫与底座 -->
+    <rect x="188" y="254" width="286" height="134" rx="16" fill="#dbe7ea"/>
+    <path d="M188 300 C262 290 398 308 474 296" stroke-width="2.8"/>
+    <path d="M330 260 C326 300 334 344 330 388" stroke-width="2.4"/>
+    <path d="M208 388 L208 402 M450 388 L450 402" stroke-width="5"/>
+    <!-- 抱枕 -->
+    <path d="M228 264 C252 252 286 258 292 278 C280 294 244 296 228 282" fill="#f4cd5e" stroke-width="2.6"/>
+    <path d="M384 264 C410 252 440 260 446 280 C432 296 398 294 384 280" fill="#f2c9bb" stroke-width="2.6"/>
+  </g>
+
+  <!-- 被挡住的插座 -->
+  <g>
+    <rect x="354" y="308" width="40" height="34" rx="4" fill="#fffdf7" stroke="#cf462d" stroke-width="3.2"/>
+    <path d="M368 320 L368 331 M381 320 L381 331" stroke="#cf462d" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="374" cy="325" r="48" stroke="#cf462d" stroke-width="2.6" stroke-dasharray="8 8"/>
+  </g>
+  <!-- 插座被挡的批注 -->
+  <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+    <path d="M322 352 C300 380 282 390 256 400"/>
+  </g>
+  <text x="252" y="424" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#cf462d">插座被挡死</text>
+
+  <!-- 右侧书桌：按家具高度定位 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="560" y="312" width="162" height="18" rx="3" fill="#e3b675"/>
+    <path d="M578 330 L578 388 M704 330 L704 388"/>
+    <!-- 显示器 -->
+    <rect x="602" y="236" width="92" height="56" rx="5" fill="#d6e4ec" stroke-width="2.6"/>
+    <path d="M648 292 L648 308 M626 310 L670 310" stroke-width="2.6"/>
+    <path d="M612 252 C630 246 660 250 676 256" stroke-width="1.8" opacity=".5"/>
+    <!-- 桌面插座 -->
+    <rect x="574" y="196" width="36" height="32" rx="4" fill="#fffdf7" stroke-width="2.6"/>
+    <path d="M586 207 L586 217 M598 207 L598 217" stroke-width="2.6"/>
+    <path d="M610 208 C620 204 626 200 632 196" stroke="#22344a" stroke-width="2.4" fill="none"/>
+    <!-- 对勾 -->
+    <path d="M676 200 L684 210 L700 188" stroke="#3e7457" stroke-width="3.4"/>
+  </g>
+  <text x="636" y="180" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#3e7457">按家具高度定位</text>
+
+  <!-- 左侧层高标注 -->
+  <g stroke="#22344a" stroke-width="2.2" stroke-linecap="round">
+    <path d="M104 388 L104 325" marker-start="url(#sockArrowInk)" marker-end="url(#sockArrowInk)"/>
+    <path d="M96 388 L112 388 M96 325 L112 325"/>
+  </g>
+  <text x="84" y="360" text-anchor="middle" transform="rotate(-90 84 360)" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">插座离地 30cm</text>
+
+  <!-- 右下角批注 -->
+  <text x="732" y="436" text-anchor="end" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">家具没放线，插座全凭感觉定</text>
+</svg>

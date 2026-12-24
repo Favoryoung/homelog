@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="schTitle schDesc">
+  <title id="schTitle">工种衔接拖延时间线简笔画</title>
+  <desc id="schDesc">定制门没定耽误漆工 2 周、铝扣板预约晚了多等 1 周、全屋定制拖了近 2 个月，工人干一天等一周。</desc>
+  <defs>
+    <pattern id="schGap" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#cf462d" stroke-width="1.5" opacity=".35"/>
+    </pattern>
+    <marker id="schArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="#59677a"/>
+    </marker>
+    <marker id="schArrowRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="#cf462d"/>
+    </marker>
+  </defs>
+
+  <!-- 顶部说明 -->
+  <text x="56" y="40" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">施工预约没提前：干一天，等一周</text>
+
+  <!-- 第一行：定制门 → 漆工等 2 周 -->
+  <g stroke="#22344a" stroke-width="3" stroke-linejoin="round">
+    <rect x="56" y="104" width="134" height="62" rx="9" fill="#d6e4ec"/>
+  </g>
+  <text x="123" y="143" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">定制门</text>
+  <g stroke="#cf462d" stroke-width="2.4">
+    <rect x="190" y="114" width="306" height="42" rx="8" fill="url(#schGap)" stroke-dasharray="9 7"/>
+  </g>
+  <text x="343" y="142" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">漆工等门 · 白等 2 周</text>
+  <g stroke="#22344a" stroke-width="3" stroke-linejoin="round">
+    <rect x="522" y="104" width="154" height="62" rx="9" fill="#f6e2be"/>
+  </g>
+  <text x="599" y="143" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">漆工进场</text>
+  <!-- 等待标记 -->
+  <g transform="translate(716 100)">
+    <circle cx="0" cy="0" r="26" fill="#fbf7ec" stroke="#cf462d" stroke-width="2.8"/>
+    <path d="M0 -13 L0 0 L9 6" stroke="#cf462d" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="0" y="46" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#59677a">等！</text>
+  </g>
+
+  <!-- 第二行：铝扣板 → 排期多等 1 周 -->
+  <g stroke="#22344a" stroke-width="3" stroke-linejoin="round">
+    <rect x="56" y="196" width="134" height="62" rx="9" fill="#d6e4ec"/>
+  </g>
+  <text x="123" y="235" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">铝扣板</text>
+  <g stroke="#cf462d" stroke-width="2.4">
+    <rect x="190" y="206" width="250" height="42" rx="8" fill="url(#schGap)" stroke-dasharray="9 7"/>
+  </g>
+  <text x="315" y="234" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">预约晚了 · 多等 1 周</text>
+  <g stroke="#22344a" stroke-width="3" stroke-linejoin="round">
+    <rect x="466" y="196" width="154" height="62" rx="9" fill="#f6e2be"/>
+  </g>
+  <text x="543" y="235" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">安装排期</text>
+
+  <!-- 第三行：全屋定制 → 拖近 2 个月 -->
+  <g stroke="#22344a" stroke-width="3" stroke-linejoin="round">
+    <rect x="56" y="288" width="134" height="62" rx="9" fill="#d6e4ec"/>
+  </g>
+  <text x="123" y="327" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">全屋定制</text>
+  <g stroke="#cf462d" stroke-width="2.4">
+    <rect x="190" y="298" width="462" height="42" rx="8" fill="url(#schGap)" stroke-dasharray="9 7"/>
+  </g>
+  <text x="421" y="326" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">选太久 + 没积极推进 · 被硬控近 2 个月</text>
+  <g stroke="#cf462d" stroke-width="3" stroke-linecap="round">
+    <path d="M668 316 L694 316 M682 304 L694 316 L682 328"/>
+  </g>
+
+  <!-- 右下角等待的小人 -->
+  <g transform="translate(660 386)" stroke="#22344a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="17" fill="#fbf7ec"/>
+    <path d="M-15 -8 C-10 -22 10 -22 15 -8" fill="#f4cd5e"/>
+    <path d="M0 17 L0 46 M0 26 L-24 34 M0 26 L26 32"/>
+    <path d="M0 46 L-16 64 M0 46 L16 64"/>
+    <path d="M22 -26 L30 -34 M34 -14 L44 -18 M30 -44 L36 -50" stroke="#59677a" stroke-width="2.4"/>
+  </g>
+  <text x="612" y="386" text-anchor="end" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">干等中…</text>
+
+  <!-- 底部总结 -->
+  <text x="56" y="440" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">提前预约、排好工序表，别让下道工种等材料和师傅</text>
+</svg>

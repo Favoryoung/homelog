@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="beamTitle beamDesc">
+  <title id="beamTitle">拆旧后梁太低的简笔画</title>
+  <desc id="beamDesc">拆旧之后才发现卧室和卫生间的梁都很低，人站着会撞头，设计图需要重新改。</desc>
+  <defs>
+    <pattern id="beamHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.5" opacity=".24"/>
+    </pattern>
+    <pattern id="beamFill" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#2e6c93" stroke-width="1.5" opacity=".4"/>
+    </pattern>
+    <marker id="beamArrowRed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 房间框 + 地面 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="50" y="52" width="700" height="330" fill="url(#beamHatch)"/>
+    <path d="M50 382 C240 386 560 378 750 382"/>
+  </g>
+
+  <!-- 低梁 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="250" y="80" width="380" height="138" fill="url(#beamFill)"/>
+    <path d="M250 218 L630 218"/>
+  </g>
+  <text x="440" y="132" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="24" fill="#22344a">拆完才看见的梁</text>
+  <text x="440" y="170" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">卧室 / 卫生间 都太低</text>
+
+  <!-- 小人撞头 -->
+  <g stroke="#22344a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="148" cy="286" r="24" fill="#fbf7ec"/>
+    <path d="M148 310 L148 364 M148 326 L116 344 M148 326 L182 334 M148 364 L124 398 M148 364 L174 398"/>
+    <!-- 安全帽 -->
+    <path d="M122 280 C126 260 168 258 176 280" fill="#f4cd5e"/>
+  </g>
+  <!-- 撞头提示 -->
+  <g stroke="#cf462d" stroke-width="3.4" stroke-linecap="round">
+    <path d="M174 268 L190 256 M178 282 L196 282 M174 296 L190 306"/>
+  </g>
+  <!-- 梁底高度虚线到小人头顶 -->
+  <path d="M250 218 L196 218" stroke="#cf462d" stroke-width="2.4" stroke-dasharray="7 7" stroke-linecap="round"/>
+
+  <!-- 右侧红色层高标注 -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round">
+    <path d="M684 382 L684 220" marker-start="url(#beamArrowRed)" marker-end="url(#beamArrowRed)"/>
+    <path d="M672 382 L696 382 M672 220 L696 220"/>
+  </g>
+  <text x="716" y="306" text-anchor="middle" transform="rotate(90 716 306)" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">净高太低</text>
+
+  <!-- 左上角批注 -->
+  <text x="50" y="30" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#59677a">先签约拆旧 → 才让设计师量房</text>
+  <text x="400" y="444" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="22" fill="#cf462d">拆旧前先把梁位、梁高量清楚，再定设计</text>
+</svg>

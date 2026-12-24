@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="holeTitle holeDesc">
+  <title id="holeTitle">书桌内嵌 50 走线管与升降桌不适配的简笔画</title>
+  <desc id="holeDesc">书桌上下预埋的内嵌 50 走线管，遇上会升降的桌子管口对不上，最后只能自己把多余的孔堵上。</desc>
+  <defs>
+    <pattern id="holeWall" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#22344a" stroke-width="1.3" opacity=".13"/>
+    </pattern>
+    <pattern id="holeHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#59677a" stroke-width="1.3" opacity=".35"/>
+    </pattern>
+    <marker id="holeArrowRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#cf462d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 墙面 / 地面 -->
+  <rect x="48" y="42" width="704" height="330" fill="url(#holeWall)" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M48 372 C230 376 560 368 752 372" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 内嵌 50 管：墙上的上下两个孔 -->
+  <g stroke="#22344a" stroke-width="3">
+    <circle cx="408" cy="138" r="28" fill="#fffdf7"/>
+    <circle cx="408" cy="138" r="18" stroke="#2e6c93" stroke-width="2.2" stroke-dasharray="5 5"/>
+    <circle cx="408" cy="320" r="28" fill="#fffdf7"/>
+    <circle cx="408" cy="320" r="18" stroke="#2e6c93" stroke-width="2.2" stroke-dasharray="5 5"/>
+    <!-- 墙内的走线管（被升降桌挡住视线，虚线示意） -->
+    <path d="M408 166 L408 292" stroke="#22344a" stroke-width="2.4" stroke-dasharray="6 7"/>
+  </g>
+  <text x="446" y="100" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">书桌上下内嵌 50 管</text>
+  <text x="446" y="126" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">本来打算方便走线</text>
+
+  <!-- 升降桌 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="206" y="246" width="404" height="16" rx="4" fill="#e3b675"/>
+    <path d="M240 262 L240 372 M576 262 L576 372"/>
+    <path d="M218 372 L262 372 M558 372 L598 372" stroke-width="5"/>
+  </g>
+  <!-- 桌上的显示器 -->
+  <g stroke="#22344a" stroke-width="2.8" stroke-linejoin="round">
+    <rect x="330" y="180" width="130" height="52" rx="5" fill="#d6e4ec"/>
+    <path d="M395 232 L395 244 M368 246 L422 246" stroke-width="2.6"/>
+  </g>
+
+  <!-- 桌子会升降的箭头 -->
+  <g stroke="#2e6c93" stroke-width="3" stroke-linecap="round">
+    <path d="M664 258 L664 366 M664 366 L650 350 M664 366 L678 350"/>
+    <path d="M664 286 L650 262 M664 286 L678 262"/>
+  </g>
+  <text x="704" y="316" text-anchor="middle" transform="rotate(90 704 316)" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#2e6c93">桌子会升降</text>
+
+  <!-- 红色叉：对不上 -->
+  <g stroke="#cf462d" stroke-width="5" stroke-linecap="round">
+    <path d="M426 198 L460 228 M460 198 L426 228"/>
+  </g>
+
+  <!-- 黄色便签 -->
+  <g transform="rotate(-2.5 150 152)">
+    <rect x="64" y="104" width="196" height="94" rx="3" fill="#f4cd5e" stroke="#22344a" stroke-width="2.6"/>
+    <text x="162" y="144" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">当时想：</text>
+    <text x="162" y="174" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">留着可能有用</text>
+  </g>
+
+  <!-- 已堵上的孔（上孔被堵住示意） -->
+  <g transform="translate(660 180)">
+    <circle cx="0" cy="0" r="26" fill="#fffdf7" stroke="#3e7457" stroke-width="3"/>
+    <circle cx="0" cy="0" r="26" fill="url(#holeHatch)" stroke="#3e7457" stroke-width="3"/>
+    <path d="M-10 -10 L10 10 M10 -10 L-10 10" stroke="#3e7457" stroke-width="3" stroke-linecap="round"/>
+    <text x="0" y="48" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#3e7457">多余的孔：自己堵上</text>
+  </g>
+  <path d="M634 196 C566 190 512 176 458 162" stroke="#3e7457" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 6"/>
+
+  <!-- 底部提示 -->
+  <text x="70" y="424" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#cf462d">升降桌一升一降，管口根本对不上 → 白打孔，还要自己封</text>
+  <text x="70" y="450" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">走线孔 / 50 管，按实际家具来定，别为“可能有用”乱打孔</text>
+</svg>

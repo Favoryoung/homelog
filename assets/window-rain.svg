@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none" role="img" aria-labelledby="windowTitle windowDesc">
+  <title id="windowTitle">雨季窗户没装的简笔画示意图</title>
+  <desc id="windowDesc">窗户没装，大雨从敞开的窗洞灌进屋里，积水顺着楼板缝隙渗到楼下，楼下的天花板开始滴水。</desc>
+  <defs>
+    <marker id="winArrowRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#cf462d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="winArrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#2e6c93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <pattern id="winHatch" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="13" stroke="#22344a" stroke-width="1.5" opacity=".16"/>
+    </pattern>
+    <pattern id="winSlab" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#22344a" stroke-width="1.6" opacity=".28"/>
+    </pattern>
+  </defs>
+
+  <!-- 墙体 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="60" y="56" width="680" height="302" fill="url(#winHatch)"/>
+    <!-- 墙面上的窗洞 -->
+    <rect x="262" y="104" width="268" height="200" fill="#d6e4ec"/>
+    <rect x="276" y="118" width="240" height="172" fill="#eef4f6" stroke="#2e6c93" stroke-width="2.2" stroke-dasharray="8 8"/>
+    <!-- 窗洞下方的水洼 -->
+    <path d="M270 304 C320 298 400 310 455 302 C490 298 512 302 530 304" stroke="#2e6c93" stroke-width="3"/>
+    <path d="M288 316 C330 310 370 318 404 312" stroke="#2e6c93" stroke-width="2.2" opacity=".6"/>
+  </g>
+  <text x="396" y="232" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="25" fill="#59677a" paint-order="stroke" stroke="#eef4f6" stroke-width="7" stroke-linejoin="round">窗户还没装</text>
+  <text x="396" y="266" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#2e6c93" paint-order="stroke" stroke="#eef4f6" stroke-width="6" stroke-linejoin="round">窗洞还敞着</text>
+
+  <!-- 雨云 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M248 66 C232 50 244 28 270 28 C274 8 306 0 328 16 C344 0 382 4 388 26 C420 20 448 34 446 54 C470 54 480 66 468 76 L262 76 C254 74 248 70 248 66 Z" fill="#d6e4ec"/>
+  </g>
+  <g stroke="#2e6c93" stroke-width="3.2" stroke-linecap="round">
+    <path d="M290 88 L272 130"/>
+    <path d="M322 86 L302 142"/>
+    <path d="M354 88 L334 132"/>
+    <path d="M386 86 L368 140"/>
+    <path d="M418 88 L400 134"/>
+    <path d="M446 86 L430 128"/>
+    <path d="M300 154 L284 192"/>
+    <path d="M336 160 L318 206"/>
+    <path d="M370 152 L356 190"/>
+    <path d="M406 158 L390 204"/>
+    <path d="M436 150 L424 184"/>
+  </g>
+
+  <!-- 左侧红字批注 -->
+  <g transform="rotate(-2 150 138)">
+    <text x="150" y="136" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#cf462d">大雨直接灌进屋</text>
+    <path d="M88 150 C128 158 170 144 212 152" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M222 168 C244 178 256 190 266 204" marker-end="url(#winArrowRed)"/>
+  </g>
+
+  <!-- 右侧提醒 -->
+  <g transform="rotate(-4 632 192)">
+    <text x="632" y="176" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="29" fill="#cf462d">雨季前</text>
+    <text x="632" y="218" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="29" fill="#cf462d">先把窗装上</text>
+    <path d="M570 232 C604 240 660 226 696 234" stroke="#cf462d" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="632" y="272" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">别等大雨来了才后悔</text>
+  <text x="632" y="304" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#59677a">窗框装好先做防水打胶</text>
+
+  <!-- 地面与楼板 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 358 L740 358"/>
+    <rect x="60" y="358" width="680" height="34" fill="url(#winSlab)"/>
+    <path d="M60 392 L740 392"/>
+    <path d="M60 420 C260 416 520 424 740 420"/>
+  </g>
+  <!-- 地面水洼 -->
+  <g stroke="#2e6c93" stroke-width="3" stroke-linecap="round">
+    <path d="M284 348 C330 338 378 352 420 342 C464 334 504 346 542 342"/>
+    <path d="M312 354 C344 350 366 356 390 352"/>
+  </g>
+
+  <!-- 渗水穿过楼板 -->
+  <g stroke="#2e6c93" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="6 8">
+    <path d="M372 340 L372 388"/>
+    <path d="M402 336 L402 390"/>
+    <path d="M432 342 L432 386"/>
+  </g>
+  <g fill="#2e6c93" stroke="none">
+    <path d="M382 402 C386 410 390 414 390 419 C390 425 386 430 382 430 C378 430 374 425 374 419 C374 414 378 410 382 402 Z"/>
+    <path d="M412 400 C416 408 420 412 420 417 C420 423 416 428 412 428 C408 428 404 423 404 417 C404 412 408 408 412 400 Z"/>
+    <path d="M442 404 C446 412 450 416 450 421 C450 427 446 432 442 432 C438 432 434 427 434 421 C434 416 438 412 442 404 Z"/>
+  </g>
+
+  <!-- 楼下天花板水渍 -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M316 432 C332 414 356 414 370 424 C382 408 410 406 426 420 C442 404 474 406 488 422 C506 410 532 414 548 430" fill="#f2c9bb" fill-opacity=".55" stroke-dasharray="8 6"/>
+  </g>
+
+  <!-- 底部红字 -->
+  <text x="566" y="466" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#cf462d">漏到楼下：天花板泡了，损失巨大</text>
+  <text x="70" y="466" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">积水顺着楼板缝隙往下渗</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="flueTitle flueDesc">
+  <title id="flueTitle">烟道漏烟原因简笔画</title>
+  <desc id="flueDesc">烟道被师傅打孔、上下层接缝开裂、止逆阀没封严，烟从墙上的插座里漏出来。</desc>
+  <defs>
+    <pattern id="flueWall" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#22344a" stroke-width="1.3" opacity=".13"/>
+    </pattern>
+    <marker id="flueArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#cf462d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 厨房墙面 + 地面 -->
+  <rect x="46" y="66" width="708" height="318" fill="url(#flueWall)" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M46 384 L754 384" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 烟道 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="472" y="86" width="156" height="298" fill="#dbe7ea"/>
+    <!-- 烟道上下层接缝（开裂） -->
+    <path d="M472 228 L500 222 L526 232 L552 220 L584 234 L610 224 L628 230" stroke="#cf462d" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <text x="550" y="118" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#22344a">烟道</text>
+
+  <!-- 被打破的孔 -->
+  <g stroke="#cf462d" stroke-width="3.4" stroke-linecap="round">
+    <path d="M468 178 C484 170 496 182 502 198 C492 212 478 214 470 204" fill="#fffdf7"/>
+  </g>
+
+  <!-- 烟从孔里漏出来，顺着墙缝钻到插座 -->
+  <g stroke="#59677a" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 7" fill="none">
+    <path d="M462 190 C430 186 408 198 388 214 C370 230 356 246 340 248"/>
+    <path d="M462 200 C436 204 418 214 402 226 C382 242 362 256 340 260"/>
+  </g>
+  <text x="426" y="168" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#59677a">烟顺着墙缝跑</text>
+
+  <!-- 插座漏烟 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="292" y="230" width="58" height="54" rx="6" fill="#fffdf7"/>
+    <path d="M308 244 L308 262 M330 244 L330 262" stroke-width="2.8"/>
+  </g>
+  <!-- 插座冒烟 -->
+  <g stroke="#59677a" stroke-width="2.8" stroke-linecap="round" fill="none">
+    <path d="M306 220 C300 208 310 198 304 186"/>
+    <path d="M322 218 C316 204 328 194 322 180"/>
+    <path d="M338 220 C332 208 344 198 338 186"/>
+  </g>
+  <g transform="rotate(-3 230 292)">
+    <text x="230" y="292" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="23" fill="#cf462d">插座漏烟！</text>
+    <path d="M170 306 C200 314 236 300 268 308" stroke="#cf462d" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 止逆阀 -->
+  <g stroke="#22344a" stroke-width="3">
+    <circle cx="550" cy="330" r="34" fill="#fbf7ec"/>
+    <path d="M550 296 L550 364 M524 330 L576 330" stroke-width="2.4"/>
+    <path d="M534 310 C544 320 544 340 534 350" stroke="#cf462d" stroke-width="3"/>
+  </g>
+  <text x="550" y="382" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#59677a">止逆阀</text>
+
+  <!-- 编号批注 -->
+  <g transform="translate(418 116)">
+    <circle cx="-24" cy="-8" r="14" fill="#cf462d"/>
+    <text x="-24" y="-2" text-anchor="middle" font-family="'Hannotate SC','Helvetica',sans-serif" font-size="18" fill="#fbf7ec">1</text>
+    <text x="0" y="-2" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">烟道上打孔</text>
+  </g>
+  <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+    <path d="M430 122 C446 134 458 146 470 160" marker-end="url(#flueArrow)"/>
+  </g>
+
+  <g transform="translate(636 214)">
+    <circle cx="0" cy="0" r="14" fill="#cf462d"/>
+    <text x="0" y="6" text-anchor="middle" font-family="'Helvetica',sans-serif" font-size="17" fill="#fbf7ec">2</text>
+    <text x="20" y="6" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d">接缝裂开</text>
+  </g>
+  <path d="M634 214 C618 214 606 218 592 222" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#flueArrow)"/>
+
+  <g transform="translate(636 330)">
+    <circle cx="0" cy="0" r="14" fill="#cf462d"/>
+    <text x="0" y="6" text-anchor="middle" font-family="'Helvetica',sans-serif" font-size="17" fill="#fbf7ec">3</text>
+    <text x="20" y="6" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d">没封严</text>
+  </g>
+  <path d="M634 330 C612 330 598 330 584 330" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#flueArrow)"/>
+
+  <!-- 顶部 / 底部提示 -->
+  <text x="64" y="44" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">烟道施工一定要盯紧：别打孔 · 补接缝 · 封止逆阀</text>
+  <text x="64" y="438" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#59677a">我们因为这个漏烟，自己前前后后整改了很多次</text>
+</svg>

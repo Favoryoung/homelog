@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="cabTitle cabDesc">
+  <title id="cabTitle">砖砌橱柜高度误差简笔画</title>
+  <desc id="cabDesc">原计划橱柜完成面 85 厘米、台面 5 毫米钢板，工人按 3 毫米石材做，成品只有 82.5 厘米。</desc>
+  <defs>
+    <pattern id="cabBrick" width="40" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0 L40 0 M0 24 L40 24 M20 0 L20 24" stroke="#22344a" stroke-width="1.4" opacity=".28"/>
+    </pattern>
+    <marker id="cabArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 地面 -->
+  <path d="M50 400 C240 404 560 396 754 400" stroke="#22344a" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 砖砌柜体 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="110" y="282" width="540" height="118" fill="#fbf7ec"/>
+    <rect x="110" y="282" width="540" height="118" fill="url(#cabBrick)"/>
+    <!-- 柜门板示意 -->
+    <path d="M382 290 L382 400" stroke-width="2.4"/>
+  </g>
+  <!-- 实际台面（石材） -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="98" y="266" width="564" height="18" rx="2" fill="#d8cdb8"/>
+  </g>
+
+  <!-- 计划完成面 85cm -->
+  <path d="M90 232 L660 232" stroke="#2e6c93" stroke-width="2.6" stroke-dasharray="9 8" stroke-linecap="round"/>
+  <text x="676" y="238" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#2e6c93">计划 85cm</text>
+
+  <!-- 实际高度标注 -->
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round">
+    <path d="M714 400 L714 268" marker-start="url(#cabArrow)" marker-end="url(#cabArrow)"/>
+    <path d="M702 400 L726 400 M702 268 L726 268"/>
+  </g>
+  <text x="742" y="342" text-anchor="middle" transform="rotate(90 742 342)" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d">实际 82.5cm</text>
+
+  <!-- 差距标注 -->
+  <g stroke="#cf462d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M72 232 L72 266" marker-start="url(#cabArrow)" marker-end="url(#cabArrow)"/>
+  </g>
+  <text x="62" y="254" text-anchor="end" transform="rotate(-90 62 254)" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#cf462d">差 2.5cm</text>
+
+  <!-- 顶部材料交底 -->
+  <g stroke="#22344a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="90" y="96" width="104" height="12" rx="2" fill="#c9d3d9"/>
+    <text x="142" y="134" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">原计划：5mm 钢板</text>
+    <rect x="404" y="96" width="104" height="7" rx="2" fill="#d8cdb8"/>
+    <text x="456" y="134" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d">工人按：3mm 石材</text>
+  </g>
+  <g stroke="#59677a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M292 108 L330 104"/>
+    <path d="M318 96 L336 104 L318 116"/>
+  </g>
+  <text x="340" y="172" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#59677a">材料 + 完成面高度没写进交底单</text>
+
+  <!-- 底部批注 -->
+  <text x="60" y="444" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">砖砌橱柜：高度、台面材质厚度、完成面，提前和工人签字确认</text>
+</svg>
