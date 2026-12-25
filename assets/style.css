@@ -873,3 +873,27 @@ svg {
     break-inside: avoid;
   }
 }
+@media (max-width: 900px) {
+  .hero-copy {
+    display: contents;
+  }
+
+  .hero-copy > .eyebrow,
+  .hero-copy > .hero-title,
+  .hero-copy > .hero-lede {
+    order: 1;
+  }
+
+  .hero-art {
+    order: 2;
+  }
+
+  .hero-copy > .hero-facts {
+    order: 3;
+    width: 100%;
+  }
+
+  .hero-copy > .scroll-cue {
+    order: 4;
+  }
+}
