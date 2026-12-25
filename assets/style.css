@@ -335,10 +335,10 @@ svg {
 
 .pit-nav a {
   flex: none;
-  padding: 6px 6px;
+  padding: 5px 4px;
   border-radius: 8px;
   font-family: var(--font-hand);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--ink-soft);
   white-space: nowrap;
   transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
