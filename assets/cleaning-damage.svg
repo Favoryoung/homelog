@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="cleanTitle cleanDesc">
+  <title id="cleanTitle">开荒保洁腐蚀性清洁剂损伤美缝、龙头和不锈钢台面的简笔画</title>
+  <desc id="cleanDesc">开荒保洁用了腐蚀性清洁剂，瓷砖美缝被咬花、水龙头表面发花、不锈钢台面留下斑点。</desc>
+  <defs>
+    <marker id="cleanArrowRed" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#cf462d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <pattern id="cleanSteel" width="18" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="18" y2="0" stroke="#22344a" stroke-width="1" opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <!-- 顶部标题 -->
+  <text x="400" y="34" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#22344a">开荒保洁前先叮嘱：别用腐蚀性清洁剂</text>
+
+  <!-- 瓷砖墙面 -->
+  <rect x="48" y="52" width="704" height="248" fill="#eef4f6" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <!-- 瓷砖缝 -->
+  <g stroke="#2e6c93" stroke-width="1.4" opacity=".35">
+    <path d="M224 52 L224 300 M400 52 L400 300 M576 52 L576 300"/>
+    <path d="M48 176 L752 176"/>
+  </g>
+  <!-- 美缝线（被腐蚀） -->
+  <g stroke="#c9a227" stroke-width="4" stroke-linecap="round">
+    <path d="M224 52 L224 300"/>
+  </g>
+  <g stroke="#cf462d" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6 6">
+    <path d="M216 196 C222 210 216 224 226 238 C218 252 230 264 222 282"/>
+  </g>
+  <!-- 美缝气泡 / 咬花 -->
+  <g stroke="#cf462d" stroke-width="2.2">
+    <circle cx="210" cy="220" r="5"/>
+    <circle cx="236" cy="242" r="4"/>
+    <circle cx="208" cy="268" r="4"/>
+  </g>
+  <text x="318" y="128" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="20" fill="#cf462d" paint-order="stroke" stroke="#eef4f6" stroke-width="6" stroke-linejoin="round">美缝被腐蚀 ✗</text>
+  <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+    <path d="M256 142 C240 160 232 178 228 194" marker-end="url(#cleanArrowRed)"/>
+  </g>
+
+  <!-- 水龙头 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="118" y="264" width="58" height="36" rx="5" fill="#c9d3d9"/>
+    <path d="M147 264 L147 202 C147 168 200 168 200 198 L200 212" fill="none"/>
+    <path d="M186 212 L214 212"/>
+    <path d="M128 264 L128 248 L142 248" stroke-width="2.6"/>
+  </g>
+  <!-- 龙头上的斑点 -->
+  <g fill="#cf462d">
+    <circle cx="150" cy="188" r="3.2"/>
+    <circle cx="166" cy="180" r="2.6"/>
+    <circle cx="196" cy="200" r="3"/>
+    <circle cx="162" cy="230" r="2.6"/>
+  </g>
+  <text x="90" y="152" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#cf462d" paint-order="stroke" stroke="#eef4f6" stroke-width="6" stroke-linejoin="round">龙头被咬花</text>
+  <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round">
+    <path d="M148 158 C156 166 164 174 172 182" marker-end="url(#cleanArrowRed)"/>
+  </g>
+
+  <!-- 不锈钢台面 -->
+  <rect x="48" y="300" width="704" height="72" fill="#c9d3d9" stroke="#22344a" stroke-width="3.4" stroke-linejoin="round"/>
+  <rect x="48" y="300" width="704" height="72" fill="url(#cleanSteel)"/>
+  <!-- 台面斑点 -->
+  <g fill="#cf462d" opacity=".85">
+    <circle cx="498" cy="330" r="5"/>
+    <circle cx="524" cy="344" r="4"/>
+    <circle cx="556" cy="326" r="4.5"/>
+    <circle cx="582" cy="348" r="5"/>
+    <circle cx="602" cy="328" r="3.6"/>
+  </g>
+  <g stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 6">
+    <path d="M482 318 C514 312 594 318 622 338"/>
+  </g>
+  <text x="360" y="346" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d" paint-order="stroke" stroke="#c9d3d9" stroke-width="6" stroke-linejoin="round">不锈钢台面发花留斑</text>
+
+  <!-- 腐蚀性清洁剂瓶 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="640" y="220" width="84" height="80" rx="10" fill="#f2c9bb"/>
+    <rect x="660" y="196" width="44" height="24" rx="4" fill="#c9d3d9"/>
+    <path d="M660 204 L634 196 L630 210 L656 214" fill="#c9d3d9"/>
+    <path d="M706 204 C720 210 724 226 712 236" />
+  </g>
+  <text x="682" y="252" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#cf462d">腐蚀性</text>
+  <text x="682" y="276" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#cf462d">清洁剂</text>
+  <!-- 警示三角 -->
+  <g transform="translate(620 130)">
+    <path d="M0 -24 L24 18 L-24 18 Z" fill="#f4cd5e" stroke="#cf462d" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0 -10 L0 6 M0 12 L0 14" stroke="#cf462d" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <text x="654" y="166" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#cf462d">强酸 / 强碱</text>
+
+  <!-- 说明小字 -->
+  <text x="64" y="404" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="17" fill="#59677a">保洁师傅水平参差，重要区域最好提前叮嘱并盯着</text>
+  <text x="400" y="446" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">腐蚀性清洁剂 = 美缝、龙头、不锈钢台面的隐形杀手</text>
+</svg>
