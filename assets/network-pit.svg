@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none" role="img" aria-labelledby="netTitle netDesc">
-  <title id="netTitle">网线回传漏做示意图</title>
-  <desc id="netDesc">弱电箱到客厅 Mesh 子路由的虚线回传网线缺失，只能依赖无线回传导致掉速。</desc>
+  <title id="netTitle">路由器移位需要两根网线的简笔画</title>
+  <desc id="netDesc">路由器从弱电箱移位出去时，弱电箱到路由器要一根网线，路由器再回弱电箱要一根回传网线；少一根回传线，弱电箱到其他点位的网线就没有入线，只能把路由器放回弱电箱或全屋用无线。</desc>
   <defs>
     <marker id="netArrowInk" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse">
       <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#22344a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -8,81 +8,81 @@
     <marker id="netArrowRed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
       <path d="M1 1 L9 5 L1 9" fill="none" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
-    <pattern id="netHatchBlue" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
-      <line x1="0" y1="0" x2="0" y2="9" stroke="#2e6c93" stroke-width="1.4" opacity=".35"/>
+    <pattern id="netHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#22344a" stroke-width="1.3" opacity=".12"/>
     </pattern>
   </defs>
 
+  <!-- 顶部说明 -->
+  <text x="400" y="38" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">路由器想移位：弱电箱 ⇄ 路由器，得布两根网线</text>
+
   <!-- 弱电箱 -->
   <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="56" y="146" width="176" height="146" rx="8" fill="#fbf7ec"/>
-    <path d="M76 146 L76 132 M96 146 L96 130 M116 146 L116 132" stroke-width="2.4"/>
-    <!-- 路由器 -->
-    <rect x="88" y="196" width="76" height="34" rx="7" fill="#d6e4ec" stroke-width="2.6"/>
-    <path d="M100 196 L96 176 M126 196 L126 172 M152 196 L156 176" stroke-width="2.4"/>
-    <circle cx="104" cy="213" r="3.4" fill="#cf462d" stroke="none"/>
-    <circle cx="116" cy="213" r="3.4" fill="#3e7457" stroke="none"/>
+    <rect x="48" y="176" width="160" height="124" rx="8" fill="#fbf7ec"/>
+    <rect x="48" y="176" width="160" height="124" rx="8" fill="url(#netHatch)" stroke="none"/>
     <!-- 光猫 -->
-    <rect x="164" y="256" width="48" height="22" rx="4" fill="#efe3c8" stroke-width="2.2"/>
-    <text x="144" y="126" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="24" fill="#22344a">弱电箱</text>
-    <text x="144" y="318" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#59677a">光猫 + 主路由</text>
+    <rect x="72" y="222" width="74" height="34" rx="6" fill="#d6e4ec" stroke-width="2.6"/>
+    <path d="M86 222 L82 202 M108 222 L108 198 M132 222 L138 202" stroke-width="2.4"/>
+    <circle cx="88" cy="239" r="3.2" fill="#cf462d" stroke="none"/>
+    <circle cx="100" cy="239" r="3.2" fill="#3e7457" stroke="none"/>
+    <text x="128" y="160" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="22" fill="#22344a">弱电箱</text>
+    <text x="122" y="284" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#59677a">光猫 + 分线</text>
   </g>
 
-  <!-- 主卧 -->
-  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="404" y="60" width="152" height="106" rx="6" fill="#fbf7ec"/>
-    <rect x="430" y="102" width="100" height="40" rx="7" fill="#dbe7ea" stroke-width="2.4"/>
-    <path d="M430 118 L418 118 M430 128 L418 128 M530 118 L542 118 M530 128 L542 128" stroke-width="2.4"/>
-    <text x="480" y="84" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">主卧</text>
+  <!-- 移位后的路由器 -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M602 104 L590 78 M700 104 L714 78"/>
+    <rect x="578" y="104" width="164" height="92" rx="10" fill="#fbf7ec"/>
+    <text x="660" y="142" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="22" fill="#22344a">路由器</text>
+    <text x="660" y="170" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="14" fill="#59677a">移位到客厅</text>
+    <circle cx="602" cy="182" r="3.2" fill="#3e7457" stroke="none"/>
+    <circle cx="614" cy="182" r="3.2" fill="#3e7457" stroke="none"/>
   </g>
 
-  <!-- 书房 -->
-  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="626" y="60" width="132" height="106" rx="6" fill="#fbf7ec"/>
-    <path d="M650 118 L734 118 M650 118 L650 136 M734 118 L734 136" stroke-width="2.4"/>
-    <rect x="670" y="100" width="44" height="26" rx="3" fill="#d6e4ec" stroke-width="2.2"/>
-    <text x="692" y="84" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="21" fill="#22344a">书房</text>
+  <!-- ① 弱电箱 → 路由器（入户线） -->
+  <g stroke="#22344a" stroke-width="3.4" stroke-linecap="round">
+    <path d="M208 192 C320 164 440 136 578 124" marker-end="url(#netArrowInk)"/>
+  </g>
+  <circle cx="278" cy="172" r="14" fill="#22344a"/>
+  <text x="278" y="178" text-anchor="middle" font-family="'Helvetica',sans-serif" font-size="17" fill="#fbf7ec">1</text>
+  <text x="396" y="110" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#22344a">弱电箱 → 路由器（入户线）</text>
+
+  <!-- ② 路由器 → 弱电箱（回传线） -->
+  <g stroke="#cf462d" stroke-width="3.6" stroke-linecap="round">
+    <path d="M578 168 C458 232 336 254 208 252" marker-end="url(#netArrowRed)"/>
+  </g>
+  <circle cx="470" cy="216" r="14" fill="#cf462d"/>
+  <text x="470" y="222" text-anchor="middle" font-family="'Helvetica',sans-serif" font-size="17" fill="#fbf7ec">2</text>
+  <text x="392" y="274" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">路由器 → 弱电箱（回传线）</text>
+  <text x="392" y="296" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="14" fill="#59677a">少这一根，下面的网口就没有入线</text>
+
+  <!-- 只布一根的后果 -->
+  <g transform="rotate(-1.5 650 258)">
+    <rect x="560" y="216" width="182" height="90" rx="4" fill="#f4cd5e" stroke="#22344a" stroke-width="2.6"/>
+    <text x="651" y="244" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">只布 1 根？</text>
+    <text x="651" y="270" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#22344a">路由放回弱电箱</text>
+    <text x="651" y="292" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="15" fill="#22344a">或 全屋用无线</text>
   </g>
 
-  <!-- 已布好的网线：弱电箱 -> 主卧、书房 -->
-  <g stroke="#22344a" stroke-width="2.8" stroke-linecap="round">
-    <path d="M232 176 C300 172 350 124 404 112" marker-end="url(#netArrowInk)"/>
-    <path d="M232 160 C232 40 600 38 640 60" marker-end="url(#netArrowInk)"/>
+  <!-- 弱电箱 → 各房间网口总线 -->
+  <g stroke="#22344a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 300 L128 338 L682 338"/>
+    <path d="M412 338 L412 356"/>
+    <path d="M544 338 L544 356"/>
+    <path d="M682 338 L682 356"/>
   </g>
-  <!-- 对勾 -->
-  <g stroke="#3e7457" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M330 122 L340 134 L358 110"/>
-    <path d="M534 52 L544 64 L562 42"/>
-  </g>
+  <text x="372" y="326" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="16" fill="#3e7457" paint-order="stroke" stroke="#f3ebd9" stroke-width="5" stroke-linejoin="round">回传回来了，各房间网口才有入线 ✓</text>
 
-  <!-- 客厅 Mesh 子路由 -->
-  <g stroke="#22344a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="470" y="282" width="262" height="128" rx="9" fill="#fbf7ec"/>
-    <text x="601" y="314" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="22" fill="#22344a">客厅 · Mesh 子路由</text>
-    <!-- 小沙发 -->
-    <rect x="502" y="340" width="150" height="46" rx="10" fill="#dbe7ea" stroke-width="2.4"/>
-    <path d="M502 358 C550 352 600 362 652 356" stroke-width="2.2"/>
-    <!-- 子路由小图标 -->
-    <rect x="678" y="346" width="40" height="16" rx="4" fill="#d6e4ec" stroke-width="2.2"/>
-    <path d="M686 346 L682 334 M696 346 L696 330 M706 346 L710 334" stroke-width="2"/>
+  <!-- 各个房间网口 -->
+  <g stroke="#22344a" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="360" y="356" width="104" height="62" rx="7" fill="#dbe7ea"/>
+    <rect x="492" y="356" width="104" height="62" rx="7" fill="#dbe7ea"/>
+    <rect x="624" y="356" width="116" height="62" rx="7" fill="#dbe7ea"/>
   </g>
+  <text x="412" y="394" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">主卧</text>
+  <text x="544" y="394" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">书房</text>
+  <text x="682" y="394" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">其他网口</text>
 
-  <!-- 缺失的回传网线 -->
-  <g stroke="#cf462d" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 9">
-    <path d="M232 262 C320 262 362 300 470 338" marker-end="url(#netArrowRed)"/>
-  </g>
-  <!-- 大叉 -->
-  <g stroke="#cf462d" stroke-width="6" stroke-linecap="round">
-    <path d="M336 296 L376 336 M376 296 L336 336"/>
-  </g>
-  <text x="348" y="270" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="25" fill="#cf462d">回传线没做</text>
-
-  <!-- 无线回传的小注 -->
-  <g transform="translate(596 420)">
-    <path d="M-84 0 C-40 -2 40 -2 84 0" stroke="#cf462d" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 6"/>
-    <text x="0" y="0" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="19" fill="#cf462d">只能无线回传 · 隔墙掉速</text>
-  </g>
-
-  <!-- 左下角批注 -->
-  <text x="60" y="436" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#59677a">水电阶段漏掉的一根线 → 全屋 Mesh 变无线</text>
+  <!-- 底部提示 -->
+  <text x="400" y="448" text-anchor="middle" font-family="'Hannotate SC','HanziPen SC','Kaiti SC','STKaiti',serif" font-size="18" fill="#22344a">少一根回传线：只能放弃移位（路由放回弱电箱），或者全部用无线</text>
 </svg>

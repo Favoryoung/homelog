@@ -600,28 +600,29 @@
         <header class="pit-head">
           <div>
             <p class="pit-kicker">PIT 09 · 水电 / 弱电 / 网络</p>
-            <h2>回传网线没做，全屋 Mesh 只能<span class="under">无线</span></h2>
+            <h2>路由器想移位，弱电箱这头得布<span class="under">两根网线</span></h2>
           </div>
           <span class="regret">后悔指数 ★★★☆☆</span>
         </header>
 
         <ul class="tags" aria-label="关键词">
-          <li>网线预埋</li>
-          <li>Mesh 回传</li>
           <li>弱电箱</li>
-          <li>六类线</li>
+          <li>路由器移位</li>
+          <li>回传网线</li>
+          <li>网线预埋</li>
         </ul>
 
         <figure class="sketch">
-          <img src="assets/network-pit.svg" alt="简笔画示意图：弱电箱到客厅 Mesh 子路由的回传网线缺失，只能无线回传" loading="lazy" />
-          <figcaption>图 09｜弱电箱 → 客厅子路由：这一根虚线，就是没预埋的回传线</figcaption>
+          <img src="assets/network-pit.svg" alt="简笔画示意图：路由器要移位时，弱电箱到路由器、路由器再回弱电箱得布两根网线，其他房间网口才有入线" loading="lazy" />
+          <figcaption>图 09｜弱电箱 → 路由器和路由器 → 弱电箱回传，两根都布了，各房间网口才有入线</figcaption>
         </figure>
 
         <p class="scene">
           <span class="label">踩坑现场</span>
-          水电交底时只想着“每个房间有网口就行”，网线确切布线没考虑清楚。
-          如果路由器要移位，弱电箱到路由器，路由器再回弱电箱 得布两根网线。
-          让师傅帮忙布线，大家都很麻烦。
+          水电交底时只想着“每个房间有网口就行”，没仔细想路由器放哪、网线怎么走。
+          后来想把路由器从弱电箱挪到客厅才发现：要移位，弱电箱到路由器、路由器再回弱电箱，得布两根网线——
+          一根把宽带送到路由器，另一根把网络传回弱电箱，再分给其他房间的网口。
+          少布一根回传线，弱电箱到其他点位的网线就没有入线，最后只能放弃移位（把路由器放回弱电箱），或者全部用无线。
         </p>
 
         <section class="tips" aria-label="避坑清单">
@@ -631,7 +632,21 @@
               <label>
                 <input type="checkbox" />
                 <span class="box" aria-hidden="true"></span>
-                <span class="txt">网线布线要考虑清楚，线路走法和用网设备要心中有数</span>
+                <span class="txt">先定好路由器放哪：如果要移出弱电箱，弱电箱到路由器位置必须预留 2 根网线——一根去程、一根回传。</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" />
+                <span class="box" aria-hidden="true"></span>
+                <span class="txt">只有 1 根线的话，要么路由器乖乖留在弱电箱，要么接受全屋无线；别等水电封槽后才想起来。</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" />
+                <span class="box" aria-hidden="true"></span>
+                <span class="txt">水电交底时把“路由器位置 + 每个房间网口 + 回传路线”画给师傅看，所有网线集中回弱电箱并贴好标签。</span>
               </label>
             </li>
           </ul>
